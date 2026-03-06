@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Monotype Corsiva", "Apple Chancery", "ITC Zapf Chancery", "URW Chancery L", cursive;
+  --color-primary: #D4AF37;
+  --color-golden: #D4AF37;
+  --color-golden-light: #F5E6BE;
+  --color-dark: #111111;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased text-zinc-300 bg-black font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+.font-corsiva {
+  font-family: var(--font-display);
+}
+
+.font-lato {
+  font-family: var(--font-sans);
+}
+
+@layer components {
+  .section-padding {
+    @apply py-20 md:py-32;
+  }
+}
